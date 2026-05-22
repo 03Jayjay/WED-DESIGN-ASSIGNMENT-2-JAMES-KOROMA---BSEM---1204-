@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FarmLink SL</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f0df;
+  color:#2f4f1f;
+}
+
+.page{
+  width:75%;
+  margin:20px auto;
+  border:3px solid #2f4f1f;
+  background:#fffaf0;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 35px;
+  background:#3f6f2a;
+  color:white;
+  border-bottom:3px solid #2f4f1f;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.logo-shape{
+  width:38px;
+  height:42px;
+  border:3px solid white;
+  clip-path:polygon(50% 0%,100% 55%,75% 100%,25% 100%,0% 55%);
+}
+
+.menu{
+  font-size:32px;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  padding:30px 45px;
+  border-bottom:3px solid #2f4f1f;
+  background:#e8f3d6;
+}
+
+.text{
+  width:42%;
+}
+
+.text h1{
+  font-size:38px;
+  line-height:1.25;
+}
+
+.text p{
+  font-size:17px;
+  line-height:1.5;
+}
+
+button{
+  border:3px solid #2f4f1f;
+  background:#2f4f1f;
+  color:white;
+  padding:10px 32px;
+  font-weight:bold;
+}
+
+/* FARM IMAGE */
+.farm-image{
+  width:45%;
+  height:210px;
+  border:3px solid #2f4f1f;
+  overflow:hidden;
+  background:white;
+}
+
+.farm-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* HOW */
+.title{
+  text-align:center;
+  font-weight:bold;
+  font-size:20px;
+  letter-spacing:2px;
+  margin:10px 0;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px 28px;
+  padding:20px 45px;
+  border-bottom:3px solid #2f4f1f;
+  background:#fffaf0;
+}
+
+.card{
+  border:3px solid #2f4f1f;
+  display:flex;
+  align-items:center;
+  gap:22px;
+  padding:15px;
+  background:#f7fbef;
+}
+
+.card-icon{
+  font-size:38px;
+  width:60px;
+  text-align:center;
+}
+
+.card h3{
+  margin:0 0 6px;
+}
+
+.card p{
+  margin:0;
+  line-height:1.35;
+}
+
+/* WHY */
+.why{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 35px;
+  border-bottom:3px solid #2f4f1f;
+  background:#e8f3d6;
+}
+
+.people{
+  font-size:42px;
+  margin-right:90px;
+}
+
+/* FOOTER */
+footer{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr 1fr;
+  gap:20px;
+  padding:18px 35px;
+  background:#d9eac1;
+  border-bottom:3px solid #2f4f1f;
+}
+
+footer p{
+  line-height:1.45;
+}
+
+.social{
+  font-size:26px;
+  letter-spacing:8px;
+}
+
+.input{
+  border:3px solid #2f4f1f;
+  padding:6px;
+  display:flex;
+  justify-content:space-between;
+  background:#fffaf0;
+}
+
+/* COPYRIGHT */
+.copy{
+  text-align:center;
+  padding:10px;
+  background:#2f4f1f;
+  color:white;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<header>
+  <div class="logo">
+    <div class="logo-shape"></div>
+    FarmLink SL
+  </div>
+
+  <div class="menu">☰</div>
+</header>
+
+<section class="hero">
+  <div class="text">
+    <h1>Fresh Produce.<br>Directly from Farmers.</h1>
+    <p>Connect with local farmers and get fresh products at the best prices.</p>
+    <button>SHOP NOW</button>
+  </div>
+
+  <div class="farm-image">
+    <img src="farm.jpeg" alt="Farm Image">
+  </div>
+</section>
+
+<div class="title">HOW IT WORKS</div>
+
+<section class="cards">
+
+  <div class="card">
+    <div class="card-icon">👤</div>
+    <div>
+      <h3>Farmers List</h3>
+      <p>Farmers list their fresh products on FarmLink SL.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🔍</div>
+    <div>
+      <h3>Search & Discover</h3>
+      <p>Buyers search and discover quality products easily.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🛒</div>
+    <div>
+      <h3>Place Order</h3>
+      <p>Place your order directly from the farmer.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🚚</div>
+    <div>
+      <h3>Fast Delivery</h3>
+      <p>Get your products delivered fresh to your location.</p>
+    </div>
+  </div>
+
+</section>
+
+<section class="why">
+  <div>
+    <b>Why FarmLink SL?</b>
+    <p>We bridge the gap between farmers and buyers, supporting local agriculture and healthy communities.</p>
+  </div>
+
+  <div class="people">👥</div>
+</section>
+
+<footer>
+
+  <div>
+    <b>About Us</b>
+    <p>FarmLink SL empowers farmers and connects them with buyers across Sierra Leone.</p>
+  </div>
+
+  <div>
+    <b>Quick Links</b>
+    <p>Home<br>Products<br>About<br>Contact</p>
+  </div>
+
+  <div>
+    <b>Contact Us</b>
+    <p>Email: info@farmlinksl.com<br>Phone: +232 76 123456</p>
+    <p class="social">f 𝕏 ▣</p>
+  </div>
+
+  <div>
+    <b>Newsletter</b>
+    <p>Subscribe to get updates and offers.</p>
+    <div class="input">
+      <span>Your email</span>
+      <span>✉</span>
+    </div>
+  </div>
+
+</footer>
+
+<div class="copy">© 2026 FarmLink SL. All rights reserved.</div>
+
+</div>
+
+</body>
+</html>
